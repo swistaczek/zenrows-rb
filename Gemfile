@@ -16,5 +16,5 @@ gem "webmock", "~> 3.0"
 gem "yard", "~> 0.9"
 
 # Linting (Standard RB = RuboCop with sensible defaults)
-gem "standard", "~> 1.51"
+gem "standard", "~> 1.53"
 gem "rubocop-minitest", "~> 0.36"
